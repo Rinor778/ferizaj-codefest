@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Physics Calculator - Physica Hub</title>
+</head>
+<body>
+
+<header class="hero-section">
+    <div class="hero-container">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="theories.html">Theories</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="calculator.html">Physics Calculator</a></li>
+        </ul>
+
+        <h1 class="hero-title">Physics Calculator</h1>
+        <p class="hero-subtitle">
+            Calculate Force, Speed, and Density instantly.
+        </p>
+    </div>
+</header>
+
+<main>
+    <section class="calculator-section">
+        <div class="container">
+
+            <h2>Force Calculator</h2>
+
+            <input type="number" id="mass" placeholder="Mass (kg)">
+            <input type="number" id="acceleration" placeholder="Acceleration (m/s²)">
+            <button onclick="calculateForce()">Calculate Force</button>
+
+            <p id="forceResult"></p>
+
+            <h2>Speed Calculator</h2>
+
+            <input type="number" id="distance" placeholder="Distance (m)">
+            <input type="number" id="time" placeholder="Time (s)">
+            <button onclick="calculateSpeed()">Calculate Speed</button>
+
+            <p id="speedResult"></p>
+
+            <h2>Density Calculator</h2>
+
+            <input type="number" id="massDensity" placeholder="Mass (kg)">
+            <input type="number" id="volume" placeholder="Volume (m³)">
+            <button onclick="calculateDensity()">Calculate Density</button>
+
+            <p id="densityResult"></p>
+
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2026 Physica Hub. All rights reserved.</p>
+    </div>
+</footer>
+</body>
+<script src="script.js"></script>
+</html>

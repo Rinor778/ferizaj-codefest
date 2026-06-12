@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz - Physica Hub</title>
+</head>
+<body>
+<header class="hero-section">
+  <div class="hero-container">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="theories.html">Theories</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="calculator.html">Physics Calculator</a></li>
+    </ul>
+    <h1 class="hero-title">Physics Quiz</h1>
+    <p class="hero-subtitle">Test your knowledge of physics with our interactive quiz. Challenge yourself and learn new concepts along the way!</p>
+    </div>
+</header>
+<main>
+    <div class="quiz-card">
+    <h3>1. What is the speed of light in a vacuum?</h3>
+
+    <button onclick="checkAnswer(this,true)">300,000 km/s</button>
+    <button onclick="checkAnswer(this,false)">150,000 km/s</button>
+    <button onclick="checkAnswer(this,false)">450,000 km/s</button>
+    <button onclick="checkAnswer(this,false)">600,000 km/s</button>
+</div>
+
+<div class="quiz-card">
+    <h3>2. Who is known as the father of modern physics?</h3>
+
+    <button onclick="checkAnswer(this,true)">Albert Einstein</button>
+    <button onclick="checkAnswer(this,false)">Isaac Newton</button>
+    <button onclick="checkAnswer(this,false)">Galileo Galilei</button>
+    <button onclick="checkAnswer(this,false)">Niels Bohr</button>
+</div>
+
+<div class="quiz-card">
+    <h3>3. What is the unit of electric current?</h3>
+
+    <button onclick="checkAnswer(this,false)">Volt</button>
+    <button onclick="checkAnswer(this,true)">Ampere</button>
+    <button onclick="checkAnswer(this,false)">Ohm</button>
+    <button onclick="checkAnswer(this,false)">Watt</button>
+</div>
+
+<h2 id="quizScore">Score: 0</h2>
+</main>
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2026 Physica Hub. All rights reserved.</p>
+    </div>
+</footer>
+</body>
+<script src="script.js"></script>
+</html>
